@@ -10,7 +10,7 @@ MATLAB := /usr/local/MATLAB/R2026a
 MEX := $(MATLAB)/bin/mex
 
 BEMBEL := ~/bembel-main/
-EIGEN := ~/usr/include/eigen3/
+EIGEN := /usr/include/eigen3/
 
 CC := gcc
 CFLAGS=-I $(MATLAB)/extern/include -I include -O -fPIC -ansi -Wall
