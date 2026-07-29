@@ -5,7 +5,7 @@ under grant agreement no. 200021_192041.
  
 README file 
 -->
-# SNF-20021_192041
+# SNF-200021_192041
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.21643800-blue)](https://doi.org/10.5281/zenodo.21643800)
 ## Description
