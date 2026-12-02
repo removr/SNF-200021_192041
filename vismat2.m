@@ -1,9 +1,9 @@
 %
 % This file is part of the project 'Adaptive Boundary Element Methods Using
-% Anisotropic Wavelets', supprted by the Swiss National Science Foundation
+% Anisotropic Wavelets', supported by the Swiss National Science Foundation
 % under grant agreement no. 200021_192041.
 %
-% Matrix compression function in MATLAB
+% Matrix visualisation function in MATLAB
 %
 
 % Visualises the matrix S in a log10 colour scale.
