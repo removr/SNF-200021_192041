@@ -1,6 +1,6 @@
 /*
  * This file is part of the project 'Adaptive Boundary Element Methods Using
- * Anisotropic Wavelets', supprted by the Swiss National Science Foundation
+ * Anisotropic Wavelets', supported by the Swiss National Science Foundation
  * under grant agreement no. 200021_192041.
  *
  * Provides the header file for the wavelet mask
@@ -9,6 +9,10 @@
 
 #ifndef MASK_H__
 #define MASK_H__
+
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 #include "sparse.h"
 
@@ -23,6 +27,10 @@
  */ 
 void dwt_mask(sparse *T, sparse *L, unsigned int J);
 
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif /* mask.h */
 

@@ -1,6 +1,6 @@
 /*
  * This file is part of the project 'Adaptive Boundary Element Methods Using
- * Anisotropic Wavelets', supprted by the Swiss National Science Foundation
+ * Anisotropic Wavelets', supported by the Swiss National Science Foundation
  * under grant agreement no. 200021_192041.
  *
  * Provides the implementation of the coordinates of the support of a piecewise

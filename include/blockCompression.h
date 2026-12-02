@@ -1,6 +1,6 @@
 /*
  * This file is part of the project 'Adaptive Boundary Element Methods Using
- * Anisotropic Wavelets', supprted by the Swiss National Science Foundation
+ * Anisotropic Wavelets', supported by the Swiss National Science Foundation
  * under grant agreement no. 200021_192041.
  *
  *
@@ -10,6 +10,10 @@
 
 #ifndef BLOCKCOMPRESSION_H__
 #define BLOCKCOMPRESSION_H__
+
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 #include <string.h>
 #include "multiindex.h"
@@ -65,6 +69,10 @@ void secondCompressBlock(double *block, double *Bs, double beta, multiindex j, m
  * 		maximum: 		pointer, set to max(j, jp)
  */
 void determineMinMax(unsigned int j, unsigned int jp, bool *maxIsPrime, unsigned int *minimum, unsigned int *maximum);
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif /* blockCompression.h */
 

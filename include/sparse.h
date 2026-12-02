@@ -1,6 +1,6 @@
 /*
  * This file is part of the project 'Adaptive Boundary Element Methods Using
- * Anisotropic Wavelets', supprted by the Swiss National Science Foundation
+ * Anisotropic Wavelets', supported by the Swiss National Science Foundation
  * under grant agreement no. 200021_192041.
  *
  *
@@ -10,6 +10,10 @@
 
 #ifndef SPARSE_H__
 #define SPARSE_H__
+
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 /*
  * Defines a sparse struct with
@@ -65,6 +69,9 @@ void init_pattern(sparse *A, unsigned long m, unsigned long n, unsigned long n_m
 
 /*
  * Frees the members of a sparse
+ *
+ * Input:
+ * 		A:	pointer to a sparse
  */
 void free_sparse(sparse *A);
 
@@ -131,6 +138,10 @@ void finish_pattern(sparse *A);
  * 		A:	pointer to a sparse
  */
 void matlab_sparse(double *ii, double *jj, double *aa, sparse *A);
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif /* sparse.h */
 
