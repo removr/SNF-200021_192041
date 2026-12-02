@@ -1,6 +1,6 @@
 /*
  * This file is part of the project 'Adaptive Boundary Element Methods Using
- * Anisotropic Wavelets', supprted by the Swiss National Science Foundation
+ * Anisotropic Wavelets', supported by the Swiss National Science Foundation
  * under grant agreement no. 200021_192041.
  *
  *
@@ -10,6 +10,10 @@
 
 #ifndef MULTIINDEX_H__
 #define MULTIINDEX_H__
+
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 /*
  * Defines a Multiindex j = (j1, j2) with the additional properties of
@@ -58,6 +62,10 @@ unsigned int oneNorm(multiindex ind);
  * 	(J, 0), (J, 1), ..., (J, J-1), (0, J), (1, J), ..., (J, J)]
  */
 multiindex* assembleAllMultiindices(unsigned int J);
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif /* multiindex.h */
 

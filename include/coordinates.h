@@ -1,6 +1,6 @@
 /*
  * This file is part of the project 'Adaptive Boundary Element Methods Using
- * Anisotropic Wavelets', supprted by the Swiss National Science Foundation
+ * Anisotropic Wavelets', supported by the Swiss National Science Foundation
  * under grant agreement no. 200021_192041.
  *
  * Provides the header file for the coordinates of the support of a wavelet
@@ -9,6 +9,10 @@
 
 #ifndef COORDINATES_H__
 #define COORDINATES_H__
+
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 #include <string.h>
 
@@ -38,6 +42,10 @@ void getSingularCoordinates(double *xs, unsigned int j, unsigned long k, unsigne
  * Returns the maximal number of singular points of a wavelet
  */
 unsigned int getMaxSingularLen();
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif /* coordinates.h */
 
